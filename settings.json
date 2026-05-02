@@ -1,0 +1,214 @@
+{
+  // ===========================================
+  // Editor - Core editing experience
+  // ===========================================
+  "editor.accessibilitySupport": "off",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.autoClosingBrackets": "always",
+  "editor.autoClosingQuotes": "always",
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  },
+  "editor.cursorBlinking": "solid",
+  "editor.fontSize": 14,
+  "editor.formatOnSave": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.minimap.enabled": false,
+  "editor.suggest.snippetsPreventQuickSuggestions": false,
+  "editor.suggestSelection": "first",
+  // ===========================================
+  // Diff Editor
+  // ===========================================
+  "diffEditor.ignoreTrimWhitespace": false,
+  "diffEditor.useInlineViewWhenSpaceIsLimited": false,
+  // ===========================================
+  // Files - File handling and formatting
+  // ===========================================
+  "files.associations": {
+    ".env": "dotenv"
+  },
+  "files.autoGuessEncoding": true,
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  // ===========================================
+  // Search
+  // ===========================================
+  "search.exclude": {
+    "**/vendor": true
+  },
+  // ===========================================
+  // Workbench - Appearance and themes
+  // ===========================================
+  "workbench.colorCustomizations": {
+    "editor.lineHighlightBackground": "#40404075"
+  },
+  "workbench.editor.empty.hint": "hidden",
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.startupEditor": "none",
+  // ===========================================
+  // Window
+  // ===========================================
+  "window.zoomLevel": 0.5,
+  // ===========================================
+  // Explorer
+  // ===========================================
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmPasteNative": false,
+  // ===========================================
+  // Debug
+  // ===========================================
+  "debug.internalConsoleOptions": "openOnSessionStart",
+  "debug.toolBarLocation": "docked",
+  // ===========================================
+  // Git & GitHub
+  // ===========================================
+  "git.autoRepositoryDetection": false,
+  "git.autofetch": false,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  "git.ignoredRepositories": [
+    "/opt/homebrew"
+  ],
+  "git.blame.ignoreWhitespace": true,
+  "git.openRepositoryInParentFolders": "always",
+  "githubPullRequests.pullBranch": "never",
+  // ===========================================
+  // Terminal
+  // ===========================================
+  "terminal.external.osxExec": "iTerm.app",
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+  "terminal.integrated.enablePersistentSessions": false,
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.gpuAcceleration": "off",
+  "terminal.integrated.persistentSessionReviveProcess": "never",
+  "terminal.integrated.profiles.osx": {
+    "zsh": {
+      "args": [
+        "-i"
+      ],
+      "path": "/bin/zsh"
+    }
+  },
+  "terminal.integrated.scrollback": 500,
+  "terminal.integrated.shellIntegration.enabled": true,
+  "terminal.integrated.splitCwd": "initial",
+  // ===========================================
+  // Security & Telemetry
+  // ===========================================
+  "security.promptForLocalFileProtocolHandling": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "telemetry.editStats.details.enabled": false,
+  "telemetry.editStats.enabled": false,
+  "telemetry.feedback.enabled": false,
+  "telemetry.telemetryLevel": "off",
+  // ===========================================
+  // SCM & Chat
+  // ===========================================
+  "chat.viewSessions.enabled": false,
+  "chat.viewSessions.orientation": "stacked",
+  "scm.defaultViewMode": "tree",
+  // ===========================================
+  // Extension: Go
+  // ===========================================
+  "go.coverOnSingleTestFile": true,
+  "go.lintFlags": [
+    "--fast"
+  ],
+  "go.lintTool": "golangci-lint",
+  "go.toolsManagement.autoUpdate": true,
+  "go.useLanguageServer": true,
+  "gopls": {
+    "ui.documentation.linksInHover": false
+  },
+  // ===========================================
+  // Extension: Vim
+  // ===========================================
+  "vim.insertModeKeyBindings": [
+    {
+      "after": [
+        "<Esc>"
+      ],
+      "before": [
+        "j",
+        "j"
+      ]
+    }
+  ],
+  "vim.leader": "<Space>",
+  "vim.useSystemClipboard": true,
+  "vim.vimrc.enable": true,
+  "vim.whichwrap": "b,s,h,l,<,>,[,],~",
+  // ===========================================
+  // Extension: Claude Code
+  // ===========================================
+  "claudeCode.preferredLocation": "panel",
+  // ===========================================
+  // Extension: GitHub Copilot (disabled)
+  // ===========================================
+  "github.copilot.enable": {
+    "*": false
+  },
+  // ===========================================
+  // Extension: Codeium
+  // ===========================================
+  "codeium.enableConfig": {
+    "*": true
+  },
+  // ===========================================
+  // Extension: Red Hat
+  // ===========================================
+  "redhat.telemetry.enabled": false,
+  // ===========================================
+  // Language-specific settings
+  // ===========================================
+  "[dockercompose]": {
+    "editor.autoIndent": "advanced",
+    "editor.defaultFormatter": "redhat.vscode-yaml",
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[go]": {
+    "editor.defaultFormatter": "golang.go",
+    "editor.snippetSuggestions": "none",
+    "editor.tabSize": 4
+  },
+  "[graphql]": {
+    "editor.tabSize": 4
+  },
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[python]": {
+    "editor.formatOnPaste": false,
+    "editor.formatOnType": false,
+    "editor.tabSize": 4
+  },
+  "[ruby]": {
+    "editor.tabSize": 2
+  },
+  "markdown.preview.doubleClickToSwitchToEditor": true,
+  "workbench.colorTheme": "GitHub Dark Default",
+  "json.schemaDownload.trustedDomains": {
+    "https://schemastore.azurewebsites.net/": true,
+    "https://raw.githubusercontent.com/": true,
+    "https://www.schemastore.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://json-schema.org/": true,
+    "https://biomejs.dev": true
+  },
+  "editor.renderWhitespace": "all",
+  "editor.unicodeHighlight.allowedCharacters": {
+    "❯": true
+  },
+  "terminal.integrated.env.osx": {
+    "Q_NEW_SESSION": "1"
+  },
+}
